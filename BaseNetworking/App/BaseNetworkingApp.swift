@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct BaseNetworkingApp: App {
+    @State private var coordinator = Coordinator()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            AppRootView()
+                .environment(coordinator)
         }
     }
 }
